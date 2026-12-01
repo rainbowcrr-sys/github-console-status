@@ -1,13 +1,13 @@
 {
   "status": "ready",
-  "version": 1796123579216,
-  "site": "https://utilize-suggest-published-commissions.trycloudflare.com",
-  "panel": "https://abstracts-unto-percentage-tells.trycloudflare.com",
+  "version": 1796123649269,
+  "site": "https://genesis-leather-shark-handhelds.trycloudflare.com",
+  "panel": "https://blog-pregnant-lbs-sports.trycloudflare.com",
   "panel_entry": "/51e780c769",
   "panel_port": 36798,
   "site_url": "https://rainbowcrrsys.de5.net",
   "panel_url": "https://administrator1panel.rainbowcrrsys.de5.net",
   "username": "rainbowcrrsys",
-  "updated_at": "2026-12-01T10:56:19Z",
+  "updated_at": "2026-12-01T11:14:09Z",
   "note": "主站与面板两条独立隧道；固定入口走 Cloudflare Worker，接力时只换隧道不改域名"
 }
