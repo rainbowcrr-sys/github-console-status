@@ -1,13 +1,13 @@
 {
-  "status": "ready",
-  "version": 1796077526263,
-  "site": "https://circuit-blend-trying-locks.trycloudflare.com",
-  "panel": "https://underground-cartoon-mon-orlando.trycloudflare.com",
+  "status": "switching",
+  "version": 1796122579674,
+  "site": "https://utilize-suggest-published-commissions.trycloudflare.com",
+  "panel": "https://abstracts-unto-percentage-tells.trycloudflare.com",
   "panel_entry": "/51e780c769",
   "panel_port": 36798,
   "site_url": "https://rainbowcrrsys.de5.net",
   "panel_url": "https://administrator1panel.rainbowcrrsys.de5.net",
   "username": "rainbowcrrsys",
-  "updated_at": "2026-11-30T22:25:26Z",
+  "updated_at": "2026-12-01T10:56:19Z",
   "note": "主站与面板两条独立隧道；固定入口走 Cloudflare Worker，接力时只换隧道不改域名"
 }
