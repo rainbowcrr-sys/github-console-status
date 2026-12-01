@@ -1,10 +1,9 @@
 {
   "status": "ready",
-  "site": "https://gif-truth-introduction-broadway.trycloudflare.com",
+  "site": "",
   "panel": "https://administratorterminal.rainbowcrrsys.de5.net",
   "site_url": "https://rainbowcrrsys.de5.net",
   "panel_url": "https://administratorterminal.rainbowcrrsys.de5.net",
-  "version": 1796130051127,
-  "note": "纯 Nginx + PHP + Node.js；主站走隧道，终端走固定域名 Worker；接力只换隧道不改域名",
-  "updated_at": "2026-12-01T13:00:51Z"
+  "version": 1796131052994,
+  "note": "纯 Nginx + PHP + Node.js；装过的软件自动重放；主站走隧道，终端走固定域名 Worker"
 }
