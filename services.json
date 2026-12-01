@@ -1,9 +1,10 @@
 {
   "status": "ready",
   "site": "",
+  "io": "",
   "panel": "https://administratorterminal.rainbowcrrsys.de5.net",
   "site_url": "https://rainbowcrrsys.de5.net",
   "panel_url": "https://administratorterminal.rainbowcrrsys.de5.net",
-  "version": 1796133796012,
+  "version": 1796134949465,
   "note": "纯 Nginx + PHP + Node.js；装过的软件自动重放；主站走隧道，终端走固定域名 Worker"
 }
