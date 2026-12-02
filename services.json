@@ -1,19 +1,19 @@
 {
   "status": "ready",
-  "site": "https://liquid-surf-because-toward.trycloudflare.com",
-  "io": "https://creativity-actress-famous-interactions.trycloudflare.com",
+  "site": "https://strange-dan-subscription-harley.trycloudflare.com",
+  "io": "https://quilt-psychology-internship-threatened.trycloudflare.com",
   "panel": "https://administratorterminal.rainbowcrrsys.de5.net",
   "site_url": "https://rainbowcrrsys.de5.net",
   "panel_url": "https://administratorterminal.rainbowcrrsys.de5.net",
-  "version": 1796160321920,
+  "version": 1796194272234,
   "note": "纯 Nginx + PHP + Node.js；主站走隧道，终端走同域 /io/* 直连 PTY；接力只换隧道不改域名",
-  "updated_at": "2026-12-01T21:25:21Z",
+  "updated_at": "2026-12-02T04:15:22Z",
   "ssh": {
-    "host": "yezxv-3-42-157-142.run.pinggy-free.link",
-    "port": 46881,
+    "host": "tazsv-20-99-245-163.run.pinggy-free.link",
+    "port": 46257,
     "user": "runner",
     "note": "真 SSH · 密码=你的访问口令 · 免费隧道约 60 分钟换一次地址",
     "expires_min": 60,
-    "updated_at": "2026-12-01T21:25:13Z"
+    "updated_at": "2026-12-02T06:51:12Z"
   }
 }
